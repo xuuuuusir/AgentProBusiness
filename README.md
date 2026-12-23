@@ -58,17 +58,9 @@ and is not available for public distribution.
 ### Dashboard | 工作台首页
 ![Dashboard](dashboard.png)
 
-### Data Import | 数据导入
-![Data Import](data-import.png)
-
 ### Profit Analysis | 利润分析
 ![Profit Analysis](profit-analysis.png)
 
-### Reconciliation | 财务对账
-![Reconciliation](reconciliation.png)
-
-### Business Report | 经营报告
-![Report](report.png)
 ## Copyright | 版权声明
 
 Copyright © 2026 Xu Xiwang.
