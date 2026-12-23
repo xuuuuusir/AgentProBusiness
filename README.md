@@ -53,7 +53,22 @@ and is not available for public distribution.
 
 本仓库仅用于产品展示及个人技术作品展示。
 核心源代码采用私有化管理，暂不对外开放。
+## Product Preview | 产品展示
 
+### Dashboard | 工作台首页
+![Dashboard](dashboard.png)
+
+### Data Import | 数据导入
+![Data Import](data-import.png)
+
+### Profit Analysis | 利润分析
+![Profit Analysis](profit-analysis.png)
+
+### Reconciliation | 财务对账
+![Reconciliation](reconciliation.png)
+
+### Business Report | 经营报告
+![Report](report.png)
 ## Copyright | 版权声明
 
 Copyright © 2026 Xu Xiwang.
